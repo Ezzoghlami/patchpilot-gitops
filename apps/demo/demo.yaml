@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: demo
-          image: ghcr.io/ezzoghlami/patchpilot-demo@sha256:5a0db85da2edda37321b16969a6a7b2df6de9f959ed472224d7e859fec373cb5
+          image: ghcr.io/ezzoghlami/patchpilot-demo@sha256:3e82e55ab94b06b281c03eba07bf131bf6a56a16e63446d98dcae0a3cd56b8be
           ports:
             - containerPort: 8000
           readinessProbe:
